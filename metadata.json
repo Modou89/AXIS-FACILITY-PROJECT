@@ -1,0 +1,7 @@
+{
+  "name": "AXIS FACILITY - Integrated Facility Management",
+  "description": "Expert B2B platform for integrated Facility Management. Specializing in hard and soft services, budget optimization (OPEX/CAPEX), and performance reporting for corporate and industrial sectors.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
